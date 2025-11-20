@@ -1,0 +1,7 @@
+{
+  "name": "Computer Qwery Chatbot",
+  "description": "A futuristic, voice-enabled diagnostic assistant for computer and laptop issues using Gemini and a custom knowledge base.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
